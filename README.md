@@ -1,6 +1,6 @@
 # repelLabels: ggrepel-style text labels for MATLAB
 
-[![View repelLabels on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/FILE-185447)
+[![View repelLabels on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/185447)
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=ECheynet/repelLabels&file=Example1_Basics.m)
 
 `repelLabels` labels the points of a 2-D MATLAB plot so that **the labels do not overlap each other, the data points or the edges of the axes**. When a label has to move away from its point, a thin leader line joins them.
